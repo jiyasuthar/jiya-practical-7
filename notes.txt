@@ -8,4 +8,3 @@ Rebase feature line
 OK line
 BUG_TOKEN
 After bug line
-Line to be reverted
